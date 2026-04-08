@@ -1,0 +1,16 @@
+{
+  "name": "@vli/mcp-server",
+  "version": "1.0.0",
+  "description": "VLI Internal Ops MCP Server — live production access for Claude Code",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "mcp-vli": "src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
